@@ -80,6 +80,8 @@ math { font-family:"STIX Two Math","Cambria Math",serif; }.guidance-term { color
 .faq-resources { margin:24px auto 0; max-width:850px; font-size:13px; color:var(--muted); }
 .faq-resources span { padding-inline:10px; }
 .citation h2 { font-size:26px; }
+.citation p { margin-top:24px; font-size:15px; }
+.citation p a { color:var(--art); }
 .citation pre { margin:20px 0 0; font:12px/1.75 ui-monospace,SFMono-Regular,Consolas,monospace; white-space:pre-wrap; overflow-wrap:anywhere; }
 footer { border-top:1px solid var(--line); padding-block:24px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; font-size:11px; color:var(--muted); }
 .demo-heading { padding-block:46px 13px; text-align:center; }.demo-heading h1 { font-size:42px; color:var(--ink); }
