@@ -25,6 +25,7 @@ nav a { text-decoration:none; }nav a:hover,nav a[aria-current=page] { color:var(
 .paper-logo { width:500px; margin-inline:auto; }
 .sr-only { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap; border:0; }
 h1 { font-size:64px; font-weight:750; line-height:1.1; color:var(--art); }
+.paper-venue { margin:-5px auto 18px; color:var(--art); font-size:19px; font-weight:700; letter-spacing:.04em; }
 .paper-title { font-size:27px; line-height:1.35; font-weight:550; color:var(--ink); margin:12px auto 20px; max-width:870px; text-wrap:balance; }
 .author-names { display:flex; justify-content:center; flex-wrap:wrap; column-gap:18px; row-gap:3px; max-width:930px; margin-inline:auto; font-size:13px; }
 .author-names span { white-space:nowrap; }sup { font-size:9px; }
